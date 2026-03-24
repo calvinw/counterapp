@@ -1,0 +1,5 @@
+{
+  "name": "Simple Counter",
+  "description": "A clean and interactive counter application with smooth animations.",
+  "requestFramePermissions": []
+}
